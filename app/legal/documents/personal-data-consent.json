@@ -1,0 +1,132 @@
+{
+  "ru": {
+    "title": "Согласие на сбор и обработку персональных данных",
+    "subtitle": "(онлайн-форма — маркетплейс ONAIDENT)",
+    "edition": "Редакция от «16» июля 2026 г.",
+    "intro": [
+      "Настоящее Согласие заключается между Пользователем (пациентом), регистрирующимся на маркетплейсе ONAIDENT или использующим его сервисы (биржа лечения, запись к врачу, личный кабинет пациента), и ТОО «ONAIDENT», БИН: 260640034573, г. Астана, р-н Сарыарка, ул. Шаймерден Косшыгулулы, д. 7, кв. 340 (далее — «Оператор»)."
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Предмет согласия",
+        "paragraphs": [
+          "Проставляя отметку «✓» в чекбоксе или нажимая кнопку «Зарегистрироваться» / «Подтвердить» / «Отправить заявку», Пользователь даёт своё явное согласие на следующее:",
+          "1) сбор, хранение и обработку персональных данных Пользователя (ФИО или псевдоним, ИИН при указании, дата рождения, контактный телефон, e-mail) в целях регистрации на Платформе и использования её сервисов;",
+          "2) при использовании биржи лечения — публикацию анонимной заявки (без ФИО и ИИН) с описанием проблемы, бюджетом и районом, доступной зарегистрированным клиникам на Платформе;",
+          "3) получение уведомлений о записях на приём, напоминаний и сервисных сообщений на указанный номер телефона и/или e-mail;",
+          "4) передачу персональных данных клинике, к врачу которой Пользователь записался, в объёме, необходимом для организации приёма;",
+          "5) обработку данных в соответствии с Политикой обработки персональных данных ONAIDENT, размещённой на сайте onaident.kz;",
+          "6) предоставление другой клинике на Платформе доступа к медицинским данным Пользователя из клиники, где он ранее проходил лечение, — исключительно по запросу самого Пользователя, подтверждённому одноразовым SMS-кодом на указанный номер телефона; независимо от этого Пользователь вправе в любой момент самостоятельно показать свои медицинские данные из личного кабинета любому врачу или клинике;",
+          "7) отправку уведомлений о записях, напоминаний и сервисных сообщений через мессенджер WhatsApp: при такой отправке номер телефона Пользователя и содержимое сообщения (имя, дата и время приёма) обрабатываются на серверах WhatsApp LLC / Meta Platforms, Inc. за пределами Республики Казахстан. Основанием трансграничной передачи является настоящее согласие субъекта персональных данных (статья 16 Закона РК «О персональных данных и их защите»). Пользователь вправе отказаться от уведомлений через WhatsApp, сообщив об этом клинике или Оператору, — в этом случае уведомления направляются иными каналами.",
+          "8) обработку с помощью AI-помощника Платформы обращений сотрудников клиники, касающихся записи Пользователя: в текст такого обращения перед передачей поставщику услуг искусственного интеллекта не включаются и заменяются масками ФИО, номер телефона, ИИН и адрес электронной почты Пользователя; медицинские данные Пользователя AI-помощнику не передаются."
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": "Подтверждения Пользователя",
+        "paragraphs": [
+          "Пользователь подтверждает, что:",
+          "– достиг(-ла) возраста 18 лет (либо действует с согласия законного представителя);",
+          "– ознакомлен(-а) с Политикой обработки персональных данных ONAIDENT;",
+          "– Согласие дано добровольно, без принуждения."
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": "Отзыв согласия и заключительные положения",
+        "paragraphs": [
+          "Пользователь вправе в любое время отозвать настоящее Согласие, направив запрос на onaident@gmail.com. Отзыв Согласия означает прекращение использования Платформы. Данные будут удалены в течение 30 дней, за исключением случаев, когда их хранение обязательно по законодательству РК.",
+          "Настоящее Согласие составлено на русском, казахском и английском языках. В случае расхождений между языковыми версиями приоритет имеет редакция на русском языке.",
+          "Настоящее Согласие вступает в силу с момента совершения соответствующего действия (проставление отметки / нажатие кнопки) и хранится в системе ONAIDENT в электронном виде."
+        ]
+      }
+    ]
+  },
+  "kk": {
+    "title": "Дербес деректерді жинауға және өңдеуге келісім",
+    "subtitle": "(онлайн-нысан — ONAIDENT маркетплейсі)",
+    "edition": "«16» шілде 2026 ж. редакциясы",
+    "intro": [
+      "Осы Келісім ONAIDENT маркетплейсінде тіркелетін немесе оның сервистерін (емдеу биржасы, дәрігерге жазылу, пациент жеке кабинеті) пайдаланатын Пайдаланушы (пациент) мен «ONAIDENT» ЖШС, БСН: 260640034573, Астана қаласы, Сарыарка ауданы, Шәймерден Көшіргұлұлы көшесі, 7 үй, 340 пәтер (бұдан әрі — «Оператор») арасында жасалады."
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Келісім мәні",
+        "paragraphs": [
+          "«✓» белгісін қою немесе «Тіркелу» / «Растау» / «Өтінім жіберу» түймесін басу арқылы Пайдаланушы мынаған өз келісімін береді:",
+          "1) Пайдаланушының дербес деректерін (Т.А.Ж. немесе бүркеншік ат, ЖСН, туған күні, телефон нөмірі, e-mail) тіркеу және Платформаның сервистерін пайдалану мақсатында жинауға, сақтауға және өңдеуге;",
+          "2) емдеу биржасын пайдаланған кезде — мәселенің сипаттамасын, бюджетті және ауданды қамтитын анонимді өтінімді (Т.А.Ж. мен ЖСН-сіз) жариялауға;",
+          "3) қабылдауға жазылу туралы хабарламалар мен сервистік хабарламалар алуға;",
+          "4) Пайдаланушы жазылған дәрігердің клиникасына дербес деректерді беруге;",
+          "5) onaident.kz сайтында орналастырылған ONAIDENT дербес деректерін өңдеу саясатына сәйкес деректерді өңдеуге;",
+          "6) Платформадағы басқа клиникаға Пайдаланушы бұрын емделген клиникадағы медициналық деректерге қолжетімділік беруге — тек Пайдаланушының өзінің сұрауы бойынша және көрсетілген телефон нөміріне жіберілген бір реттік SMS-код арқылы растаған жағдайда ғана; бұған қарамастан, Пайдаланушы кез келген уақытта жеке кабинетінен өз медициналық деректерін кез келген дәрігерге немесе клиникаға дербес көрсетуге құқылы;",
+          "7) жазылулар туралы хабарламаларды, еске салғыштар мен сервистік хабарламаларды WhatsApp мессенджері арқылы жіберуге: мұндай жіберу кезінде Пайдаланушының телефон нөмірі мен хабарлама мазмұны (аты, қабылдау күні мен уақыты) Қазақстан Республикасынан тыс орналасқан WhatsApp LLC / Meta Platforms, Inc. серверлерінде өңделеді. Трансшекаралық берудің негізі — дербес деректер субъектісінің осы келісімі («Дербес деректер және оларды қорғау туралы» ҚР Заңының 16-бабы). Пайдаланушы клиникаға немесе Операторға хабарлау арқылы WhatsApp-хабарламалардан бас тартуға құқылы — бұл жағдайда хабарламалар басқа арналармен жіберіледі.",
+          "8) клиника қызметкерлерінің Пайдаланушының жазбасына қатысты өтініштерін Платформаның AI-көмекшісі арқылы өңдеу: мұндай өтініш мәтініне жасанды интеллект қызметтерін жеткізушіге берер алдында Пайдаланушының аты-жөні, телефон нөмірі, ЖСН және электрондық пошта мекенжайы енгізілмейді және маскамен ауыстырылады; Пайдаланушының медициналық деректері AI-көмекшіге берілмейді."
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": "Пайдаланушының растаулары",
+        "paragraphs": [
+          "Пайдаланушы мыналарды растайды:",
+          "– 18 жасқа толғанын (немесе заңды өкілдің келісімімен әрекет ететінін);",
+          "– ONAIDENT дербес деректерін өңдеу саясатымен танысқанын;",
+          "– Келісім өз еркімен, ешбір қысымсыз берілгенін."
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": "Келісімді кері қайтарып алу және қорытынды ережелер",
+        "paragraphs": [
+          "Пайдаланушы onaident@gmail.com мекенжайына сұрау жіберу арқылы кез келген уақытта осы Келісімді кері қайтарып алуға құқылы. Деректер 30 күн ішінде жойылады, ҚР заңнамасы бойынша сақтау міндетті болған жағдайларды қоспағанда.",
+          "Осы Келісім орыс, қазақ және ағылшын тілдерінде жасалған. Тіл нұсқалары арасында алшақтық болған жағдайда орыс тіліндегі редакциясы басым күшке ие болады."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "title": "Consent to the collection and processing of personal data",
+    "subtitle": "(online form — ONAIDENT marketplace)",
+    "edition": "Version dated July 16, 2026",
+    "intro": [
+      "This Consent is entered into between the User (patient) registering on the ONAIDENT marketplace or using its services (treatment exchange, appointment booking, patient personal account) and ONAIDENT LLP, BIN: 260640034573, 7 Shaimerden Kosshygululy str., apt. 340, Saryarka district, Astana, Republic of Kazakhstan (hereinafter — the \"Operator\")."
+    ],
+    "sections": [
+      {
+        "id": "s1",
+        "heading": "Scope of consent",
+        "paragraphs": [
+          "By ticking the checkbox or clicking \"Register\" / \"Confirm\" / \"Submit request\", the User expressly consents to the following:",
+          "1) collection, storage, and processing of the User's personal data (full name or pseudonym, IIN if provided, date of birth, phone number, e-mail) for the purpose of registration and use of the Platform's services;",
+          "2) when using the treatment exchange — publication of an anonymous request (without full name or IIN) containing a description of the problem, budget, and district, accessible to registered clinics on the Platform;",
+          "3) receipt of appointment reminders and service notifications to the provided phone number and/or e-mail;",
+          "4) transfer of personal data to the clinic of the dentist with whom the User has booked an appointment, to the extent necessary for the organisation of the visit;",
+          "5) processing of data in accordance with the ONAIDENT Personal Data Processing Policy published on onaident.kz;",
+          "6) granting another clinic on the Platform access to the User's medical data from a clinic where they were previously treated — solely at the User's own request, confirmed by a one-time SMS code sent to the specified phone number; independently of this, the User may at any time personally show their medical data from their personal account to any dentist or clinic;",
+          "7) delivery of appointment notifications, reminders, and service messages via the WhatsApp messenger: in such delivery, the User's phone number and the message content (name, appointment date and time) are processed on servers of WhatsApp LLC / Meta Platforms, Inc. located outside the Republic of Kazakhstan. The legal basis for this cross-border transfer is this consent of the personal data subject (Article 16 of the Law of the RK \"On Personal Data and Its Protection\"). The User may opt out of WhatsApp notifications by informing the clinic or the Operator — in that case notifications are sent via other channels.",
+          "8) processing, by the Platform's AI assistant, of clinic staff requests relating to the User's appointment: before such a request is passed to the artificial-intelligence service provider, the User's full name, phone number, IIN and e-mail address are excluded from it and masked; the User's medical data is not passed to the AI assistant."
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": "User confirmations",
+        "paragraphs": [
+          "The User confirms that:",
+          "– they have reached the age of 18 (or are acting with the consent of a legal representative);",
+          "– they have read the ONAIDENT Personal Data Processing Policy;",
+          "– the Consent is given voluntarily and without coercion."
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": "Withdrawal of consent and final provisions",
+        "paragraphs": [
+          "The User may withdraw this Consent at any time by sending a request to onaident@gmail.com. Data will be deleted within 30 days, except where retention is required by the legislation of the RK.",
+          "This Consent is made in Russian, Kazakh, and English. In case of discrepancies between the language versions, the Russian version shall prevail."
+        ]
+      }
+    ]
+  }
+}
